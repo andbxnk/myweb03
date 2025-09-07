@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <style>
+      /* desendant selector */
+      /* s1 s2 คือ S2 ทั้งหมดที่อยู่ภายใต้ S1 */
+      #aa p {
+        color: #ff0000;
+        background-color: aqua;
+      }
+    </style>
+  </head>
+  <body>
+    <div id="aa">
+      <p>11</p>
+      <p>222</p>
+      <span>hello</span>
+      <div id="bb">
+        <p>3</p>
+        <div id="cc">
+          <p>4</p>
+          <span>HI</span>
+        </div>
+      </div>
+      <p>555</p>
+    </div>
+    <p>6</p>
+    <p>7</p>
+    <span>hey</span>
+    <p>8</p>
+  </body>
+</html>
